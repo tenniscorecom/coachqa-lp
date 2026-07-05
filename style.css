@@ -1,0 +1,218 @@
+:root {
+  --bg: #0d1b2a;
+  --bg-light: #16283c;
+  --text: #f0f4f8;
+  --text-sub: #9fb3c8;
+  --accent: #cdff3d;
+  --accent-dark: #a5d61a;
+  --blue: #208aef;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+}
+
+.pc-only { display: none; }
+@media (min-width: 768px) {
+  .pc-only { display: inline; }
+}
+
+/* ヘッダー・ヒーロー */
+.hero {
+  background: radial-gradient(ellipse at 70% 20%, #1d3a5f 0%, var(--bg) 60%);
+  padding-bottom: 80px;
+}
+
+.nav {
+  padding: 20px 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.beta {
+  font-size: 0.65rem;
+  background: var(--blue);
+  color: #fff;
+  border-radius: 8px;
+  padding: 2px 8px;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+.hero-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+
+h1 {
+  font-size: clamp(1.7rem, 5.5vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+.lead {
+  color: var(--text-sub);
+  font-size: clamp(0.9rem, 2.5vw, 1.05rem);
+  margin-bottom: 36px;
+}
+
+/* CTA */
+.cta {
+  display: inline-block;
+  background: var(--accent);
+  color: #12210a;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 16px 48px;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: transform 0.15s, background 0.15s;
+  box-shadow: 0 6px 24px rgba(205, 255, 61, 0.25);
+}
+
+.cta:hover {
+  background: var(--accent-dark);
+  transform: translateY(-2px);
+}
+
+.cta-note {
+  margin-top: 12px;
+  font-size: 0.8rem;
+  color: var(--text-sub);
+}
+
+/* セクション共通 */
+section {
+  padding: 72px 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+h2 {
+  text-align: center;
+  font-size: clamp(1.3rem, 4vw, 1.8rem);
+  margin-bottom: 40px;
+}
+
+/* 特徴 */
+.feature-grid {
+  display: grid;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .feature-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.feature {
+  background: var(--bg-light);
+  border-radius: 16px;
+  padding: 28px 24px;
+}
+
+.feature-icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.feature h3 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  color: var(--text-sub);
+  font-size: 0.9rem;
+}
+
+/* ステップ */
+.steps {
+  text-align: center;
+}
+
+.step-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.step-list li {
+  background: var(--bg-light);
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.step-num {
+  background: var(--blue);
+  color: #fff;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* コーチ向け */
+.coach {
+  text-align: center;
+  background: var(--bg-light);
+  border-radius: 24px;
+  max-width: 860px;
+}
+
+.coach p {
+  color: var(--text-sub);
+}
+
+/* 事前登録 */
+.register {
+  text-align: center;
+}
+
+.register p {
+  color: var(--text-sub);
+  margin-bottom: 28px;
+}
+
+/* フッター */
+.footer {
+  text-align: center;
+  padding: 32px 24px 48px;
+  color: var(--text-sub);
+  font-size: 0.8rem;
+}
