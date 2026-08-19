@@ -97,6 +97,11 @@ h1 {
   transform: translateY(-2px);
 }
 
+.cta:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
 .cta-note {
   margin-top: 12px;
   font-size: 0.8rem;
@@ -207,6 +212,21 @@ h2 {
 .register p {
   color: var(--text-sub);
   margin-bottom: 28px;
+}
+
+.register .privacy-note {
+  margin-top: 16px;
+  margin-bottom: 0;
+  font-size: 0.8rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }
 
 /* フッター */
